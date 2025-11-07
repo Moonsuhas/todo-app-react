@@ -52,4 +52,4 @@ Follow these simple steps:
 
 ### 1️⃣ Clone the repository
 ```bash
-
+  git clone -   https://github.com/Moonsuhas/todo-app-react.git
